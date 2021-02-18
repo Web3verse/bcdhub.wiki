@@ -16,7 +16,7 @@ Assuming boost's external indexer is always disabled and we rely solely on RPC,
       "network": bi.Network,
   })
   ```
-- Filtering these should limit the db storage to only specific contract data.
+- Filtering these(`GetContractsByBlock` in vestingMigration, `bi.Contracts` in standartMigration) should limit the db storage to only specific contract data.
 - `getDataFromBlock`
   ```
   data, err := bi.rpc.GetOperations(head.Level)
