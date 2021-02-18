@@ -6,9 +6,11 @@ Assuming boost's external indexer is always disabled and we rely solely on RPC,
 
 `Sync` is the main function of concern.
 
-- vestingMigration
-   ```bi.rpc.GetContractsByBlock(head.Level)```
-- standartMigration
+- `vestingMigration`
+   ```
+   bi.rpc.GetContractsByBlock(head.Level)
+   ```
+- `standartMigration`
   ```
   contracts, err := bi.Contracts.GetMany(map[string]interface{}{
       "network": bi.Network,
